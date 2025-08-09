@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B4E74EF-09CD-9DF7-CA82-3C0182F03AF0}|Assembly-CSharp.csproj|c:\\users\\shahferoz amier\\onedrive\\documenten\\github\\turnbasedrpg\\turn based rpg\\assets\\scripts\\data\\characterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B4E74EF-09CD-9DF7-CA82-3C0182F03AF0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\data\\characterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\Assets\\Scripts\\Data\\Character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Data\\Character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CharacterData.cs",
+              "DocumentMoniker": "C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\Assets\\Scripts\\Data\\CharacterData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Data\\CharacterData.cs",
+              "ToolTip": "C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\Assets\\Scripts\\Data\\CharacterData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Data\\CharacterData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T13:38:31.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\Assets\\Scripts\\Data\\Character.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Data\\Character.cs",
+              "ToolTip": "C:\\Users\\Shahferoz Amier\\OneDrive\\Documenten\\Github\\TurnBasedRPG\\Turn Based RPG\\Assets\\Scripts\\Data\\Character.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Data\\Character.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T13:36:06.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
